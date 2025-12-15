@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SecretSanta": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "TOKEN": "7585226585:AAGl_cmF9x75Zq9NBuKHKDnGhzOiVkA-0S0"
+      }
+    }
+  }
+}
